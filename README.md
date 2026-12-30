@@ -2,6 +2,8 @@
 
 Preview the official release notes for a new DSH version by hovering over the desktop app's **Update** notice at the bottom left of the sidebar.
 
+![Release notes hover preview](docs/screenshots/preview-en.png)
+
 ## Usage
 
 1. Install and enable this plugin (via **Plugins** → install a local plugin, or point the installer at this directory).
