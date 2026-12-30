@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-release-notes
+      name: dsh-release-notes
+      config: {}
